@@ -24,12 +24,12 @@
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1044.0",
     "@aws-sdk/s3-request-presigner": "^3.1044.0",
-    "@strapi/plugin-cloud": "5.45.0",
-    "@strapi/plugin-graphql": "^5.45.0",
-    "@strapi/plugin-users-permissions": "5.45.0",
-    "@strapi/provider-email-nodemailer": "^5.45.0",
-    "@strapi/provider-upload-aws-s3": "^5.45.0",
-    "@strapi/strapi": "5.45.0",
+    "@strapi/plugin-cloud": "5.67.0",
+    "@strapi/plugin-graphql": "5.67.0",
+    "@strapi/plugin-users-permissions": "5.67.0",
+    "@strapi/provider-email-nodemailer": "5.67.0",
+    "@strapi/provider-upload-aws-s3": "5.67.0",
+    "@strapi/strapi": "5.67.0",
     "nanoid": "^5.1.11",
     "pg": "8.20.0",
     "react": "^18.0.0",
@@ -54,5 +54,9 @@
   "strapi": {
     "uuid": "c15087a2-f881-48d8-8e2a-aa4082b93285",
     "installId": "60cca8473fab21e8d73c4b457a5d5e063c7e486a04387b864c5e38dd5ee0a4e8"
+  },
+  "overrides": {
+    "handlebars@4.7.9": "4.7.10",
+    "tar@7.5.11": "7.5.24"
   }
 }
